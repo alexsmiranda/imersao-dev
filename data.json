@@ -1,0 +1,49 @@
+[{
+    "nome":"JavaScript",
+    "descricao":"JavaScript (ou JS) é uma linguagem de programação leve, interpretada e orientada a objetos, amplamente utilizada para desenvolvimento web.",
+    "ano":1995,
+    "logo":"https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg",
+    "link":"https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+},
+{
+    "nome":"Python",
+    "descricao":"Python é uma linguagem de programação de alto nível, interpretada e de propósito geral, conhecida por sua sintaxe clara e legibilidade.",
+    "ano":1991,
+    "logo":"https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+    "link":"https://www.python.org/"
+},
+{
+    "nome":"Java",
+    "descricao":"Java é uma linguagem de programação orientada a objetos, de propósito geral, concorrente, baseada em classes e independente de plataforma.",
+    "ano":1995,
+    "logo":"https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg",
+    "link":"https://www.java.com/"
+},
+{
+    "nome":"C#",
+    "descricao":"C# (pronuncia-se 'C sharp') é uma linguagem de programação moderna, orientada a objetos e de tipo seguro, desenvolvida pela Microsoft.",
+    "ano":2000,
+    "logo":"https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg",
+    "link":"https://docs.microsoft.com/pt-br/dotnet/csharp/"
+},
+{
+    "nome":"TypeScript",
+    "descricao":"TypeScript é um superconjunto de JavaScript que adiciona tipagem estática opcional à linguagem, desenvolvido e mantido pela Microsoft.",
+    "ano":2012,
+    "logo":"https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg",
+    "link":"https://www.typescriptlang.org/"
+},
+{
+    "nome":"Go",
+    "descricao":"Go, também conhecida como Golang, é uma linguagem de programação de código aberto desenvolvida pelo Google, projetada para ser simples, eficiente e confiável.",
+    "ano":2009,
+    "logo":"https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg",
+    "link":"https://go.dev/"
+},
+{
+    "nome":"PHP",
+    "descricao":"PHP é uma linguagem de script de código aberto de uso geral, especialmente adequada para o desenvolvimento web e que pode ser embutida em HTML.",
+    "ano":1995,
+    "logo":"https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg",
+    "link":"https://www.php.net/"
+}]
